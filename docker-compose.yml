@@ -19,6 +19,8 @@ services:
       dockerfile: Dockerfile
       args:
         VITE_API_URL: "/api"
+        VITE_SUPABASE_URL: "${VITE_SUPABASE_URL:?Add VITE_SUPABASE_URL to .env}"
+        VITE_SUPABASE_ANON_KEY: "${VITE_SUPABASE_ANON_KEY:?Add VITE_SUPABASE_ANON_KEY to .env}"
     environment:
       NODE_ENV: production
       HOST: "0.0.0.0"
